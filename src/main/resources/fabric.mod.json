@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "myutils",
+  "version": "1.0.0",
+  "name": "MyUtils",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.myutils.MyUtils"] },
+  "mixins": ["myutils.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*" }
+}

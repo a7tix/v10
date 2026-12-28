@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.myutils.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftClientMixin", "HandledScreenAccessor", "InteractionMixin", "PlayerDropMixin", "NameProtectMixin", "MotionBlurMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
